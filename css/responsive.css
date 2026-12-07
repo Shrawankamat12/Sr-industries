@@ -1,0 +1,168 @@
+/* ============================================================
+   SR INDUSTRIES — RESPONSIVE BREAKPOINTS
+============================================================ */
+@media (max-width: 1200px) {
+  .footer-grid {
+    grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  }
+}
+
+@media (max-width: 1200px) {
+  .nav-menu {
+    position: fixed;
+    top: 76px;
+    right: -100%;
+    flex-direction: column;
+    align-items: stretch;
+    width: min(320px, 86vw);
+    height: calc(100vh - 76px);
+    background: var(--white);
+    padding: 24px 18px 40px;
+    overflow-y: auto;
+    transition: right 0.35s ease;
+    box-shadow: -12px 0 40px rgba(6, 38, 83, 0.16);
+    z-index: 1200;
+  }
+
+  .nav-menu.open {
+    right: 0;
+  }
+
+  .navbar.navbar-hero .nav-menu .nav-link {
+    color: var(--dark-navy);
+  }
+
+  .nav-link {
+    width: 100%;
+    justify-content: space-between;
+    padding: 13px 14px;
+  }
+
+  .dropdown-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+    border: none;
+    background: var(--light-blue);
+    display: none;
+    margin: 4px 0 8px;
+  }
+
+  .has-dropdown.open .dropdown-menu {
+    display: block;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-actions .btn {
+    display: none;
+  }
+}
+
+@media (max-width: 960px) {
+  .hero-dark {
+    padding: 136px 0 56px;
+    min-height: auto;
+  }
+
+  .hero-inner,
+  .split-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  #hero-3d {
+    height: 360px;
+  }
+
+  .cards-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .section {
+    padding: 60px 0;
+  }
+
+  .announcement-bar .container {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .navbar.navbar-hero {
+    top: 0;
+    position: sticky;
+  }
+
+  .hero-dark {
+    padding: 48px 0 54px;
+  }
+
+  .cards-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .policy-box,
+  .panel-box {
+    padding: 24px 20px;
+  }
+}
+
+@media (max-width: 520px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+
+  .product-actions {
+    flex-direction: column;
+  }
+
+  .whatsapp-float {
+    width: 52px;
+    height: 52px;
+    bottom: 16px;
+    right: 16px;
+  }
+
+  .back-to-top {
+    bottom: 80px;
+    right: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
