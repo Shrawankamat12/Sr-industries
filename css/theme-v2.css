@@ -607,3 +607,10 @@ html, body { max-width: 100%; overflow-x: hidden; }
   .logo img { height: 48px; }
   .navbar.scrolled .logo img { height: 44px; }
 }
+
+/* Price + warranty (catalogue) */
+.product-card .product-image { position: relative; }
+.warranty-chip { position: absolute; top: 12px; right: 12px; z-index: 2; background: linear-gradient(135deg,#f5c542,#d89b00); color: #062653; font-weight: 700; font-size: .72rem; padding: 4px 10px; border-radius: 999px; box-shadow: 0 2px 8px rgba(0,0,0,.18); }
+.price-tag { margin: 4px 0 8px; color: #062653; }
+.price-tag strong { font-size: 1.25rem; }
+.price-tag small { color: #5b6b80; font-size: .78rem; }

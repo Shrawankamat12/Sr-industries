@@ -91,11 +91,7 @@
               <a href="products.html">All Products</a>
               <a href="products.html?category=Lithium%20Scooter%20Batteries">Lithium Scooter Batteries</a>
               <a href="products.html?category=E-Rickshaw%20Batteries">E-Rickshaw Batteries</a>
-              <a href="products.html?category=LFP%20Battery%20Cells">LFP Battery Cells</a>
-              <a href="products.html?category=NMC%20Battery%20Cells">NMC Battery Cells</a>
               <a href="products.html?category=Custom%20Battery%20Packs">Custom Battery Packs</a>
-              <a href="products.html?category=EV%20Power%20Systems">EV Power Systems</a>
-              <a href="products.html?category=Battery%20Accessories">Battery Accessories</a>
             </div>
           </li>
           <li class="nav-item"><a href="custom-solutions.html" class="nav-link">Custom Solutions</a></li>
@@ -668,10 +664,10 @@
           <ul>
             <li><a href="products.html?category=Lithium%20Scooter%20Batteries">Scooter Batteries</a></li>
             <li><a href="products.html?category=E-Rickshaw%20Batteries">E-Rickshaw Batteries</a></li>
-            <li><a href="products.html?category=LFP%20Battery%20Cells">LFP Battery Cells</a></li>
-            <li><a href="products.html?category=NMC%20Battery%20Cells">NMC Battery Cells</a></li>
+            <li></li>
+            <li></li>
             <li><a href="products.html?category=Custom%20Battery%20Packs">Custom Battery Packs</a></li>
-            <li><a href="products.html?category=EV%20Power%20Systems">EV Power Systems</a></li>
+            <li></li>
           </ul>
         </div>
 
@@ -807,11 +803,11 @@
           return `
           <article class="product-card tilt-card">
             <div class="product-image">
-              <span class="product-badge">${p.category}</span>
+              <span class="product-badge">${p.category}</span><span class="warranty-chip">2 Years Warranty</span>
               <img src="${p.image}" alt="${p.name}" loading="lazy" />
             </div>
             <div class="product-info">
-              <h3>${p.name}</h3>
+              <h3>${p.name}</h3><div class="price-tag"><strong>${window.formatPrice(p)}</strong> <small>${window.priceNote(p)}</small></div>
               <div class="product-meta">
                 <span>${p.voltage}</span>
                 <span>${p.capacity}</span>

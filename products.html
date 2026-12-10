@@ -49,11 +49,7 @@
               <a href="products.html">All Products</a>
               <a href="products.html?category=Lithium%20Scooter%20Batteries">Lithium Scooter Batteries</a>
               <a href="products.html?category=E-Rickshaw%20Batteries">E-Rickshaw Batteries</a>
-              <a href="products.html?category=LFP%20Battery%20Cells">LFP Battery Cells</a>
-              <a href="products.html?category=NMC%20Battery%20Cells">NMC Battery Cells</a>
               <a href="products.html?category=Custom%20Battery%20Packs">Custom Battery Packs</a>
-              <a href="products.html?category=EV%20Power%20Systems">EV Power Systems</a>
-              <a href="products.html?category=Battery%20Accessories">Battery Accessories</a>
             </div>
           </li>
           <li class="nav-item"><a href="custom-solutions.html" class="nav-link">Custom Solutions</a></li>
@@ -76,7 +72,7 @@
       <div class="container">
         <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Products Catalogue</span></div>
         <h1>Products Catalogue</h1>
-        <p>Browse our Lithium Battery Solutions &amp; EV Power Systems. Specifications shown are sample reference data — request a quote for verified datasheets.</p>
+        <p>Browse our Lithium Battery Solutions &amp; EV Power Systems. All batteries are LiFePO₄ (LFP) with a 2 Year Warranty. Prices are ex-GST (+18% GST) — contact us for the latest quote.</p>
       </div>
     </section>
 
@@ -121,7 +117,7 @@
           <p style="font-size:0.9rem;line-height:1.7">Lithium Battery Solutions &amp; EV Power Systems.<br /><em>Powering a Greener Tomorrow.</em></p>
         </div>
         <div><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products.html">Products Catalogue</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
-        <div><h4>Product Categories</h4><ul><li><a href="products.html?category=Lithium%20Scooter%20Batteries">Scooter Batteries</a></li><li><a href="products.html?category=E-Rickshaw%20Batteries">E-Rickshaw Batteries</a></li><li><a href="products.html?category=LFP%20Battery%20Cells">LFP Battery Cells</a></li><li><a href="products.html?category=NMC%20Battery%20Cells">NMC Battery Cells</a></li><li><a href="products.html?category=Custom%20Battery%20Packs">Custom Battery Packs</a></li></ul></div>
+        <div><h4>Product Categories</h4><ul><li><a href="products.html?category=Lithium%20Scooter%20Batteries">Scooter Batteries</a></li><li><a href="products.html?category=E-Rickshaw%20Batteries">E-Rickshaw Batteries</a></li><li></li><li></li><li><a href="products.html?category=Custom%20Battery%20Packs">Custom Battery Packs</a></li></ul></div>
         <div><h4>Our Solutions</h4><ul><li><a href="custom-solutions.html">Custom Battery Solutions</a></li><li><a href="quality-testing.html">Quality &amp; Testing</a></li><li><a href="applications.html">Applications</a></li><li><a href="dealer-registration.html">Dealer Registration</a></li></ul></div>
         <div><h4>Support</h4><ul><li><a href="faq.html">FAQ</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="terms.html">Terms &amp; Conditions</a></li><li><a href="shipping-policy.html">Shipping Policy</a></li><li><a href="return-policy.html">Return Policy</a></li><li><a href="warranty.html">Warranty Policy</a></li></ul></div>
         <div>
@@ -214,11 +210,11 @@
             return `
             <article class="product-card tilt-card">
               <div class="product-image">
-                <span class="product-badge">${p.category}</span>
+                <span class="product-badge">${p.category}</span><span class="warranty-chip">2 Years Warranty</span>
                 <img src="${p.image}" alt="${p.name}" loading="lazy" />
               </div>
               <div class="product-info">
-                <h3>${p.name}</h3>
+                <h3>${p.name}</h3><div class="price-tag"><strong>${window.formatPrice(p)}</strong> <small>${window.priceNote(p)}</small></div>
                 <div class="product-meta">
                   <span>${p.voltage}</span>
                   <span>${p.capacity}</span>

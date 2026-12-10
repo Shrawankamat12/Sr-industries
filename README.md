@@ -6,6 +6,7 @@ Static, 3D-animated corporate website for **SR INDUSTRIES** (*Lithium Battery So
 
 - **16 Complete HTML Pages**:
   - `index.html`, `about.html`, `products.html`, `product-details.html`, `custom-solutions.html`, `quality-testing.html`, `applications.html`, `gallery.html`, `dealer-registration.html`, `contact.html`, `faq.html`, `privacy-policy.html`, `terms.html`, `shipping-policy.html`, `return-policy.html`, `warranty.html`
+- **Images**: all original photos kept; generic ones carry an "SR INDUSTRIES" name strip, product posters already show the brand.
 - **3D Web Experience**:
   - Interactive **Three.js** 3D hero scene (`js/three-scene.js`) with battery pack, orbiting cylindrical cells, stylized electric scooter, stylized e-rickshaw, dual energy rings, particles, mouse parallax, mobile simplification, and WebGL fallback.
   - **GSAP + ScrollTrigger** animations (`js/animations.js`) with CSS 3D card tilt and `prefers-reduced-motion` support.

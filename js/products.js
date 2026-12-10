@@ -1,227 +1,366 @@
 /* ============================================================
    SR INDUSTRIES — PRODUCT CATALOGUE DATA
-   NOTE: All product specifications below are SAMPLE DATA.
-   Replace with verified company specifications before launch.
+   Prices are ex-GST (GST 18% extra). "charger" = price includes charger.
+   All products carry a 2 Year Warranty.
 ============================================================ */
 window.PRODUCT_CATEGORIES = [
   "Lithium Scooter Batteries",
   "E-Rickshaw Batteries",
-  "LFP Battery Cells",
-  "NMC Battery Cells",
   "Custom Battery Packs",
-  "EV Power Systems",
-  "Battery Accessories",
 ];
+
+window.WARRANTY_TEXT = "2 Years Warranty (Product + Performance ≥80% capacity retention + Manufacturing & Material Defect coverage)";
+
+window.formatPrice = function (p) {
+  if (!p || !p.price) return "Price on enquiry";
+  return "₹" + p.price.toLocaleString("en-IN");
+};
+window.priceNote = function (p) {
+  if (!p || !p.price) return "";
+  return (p.priceWithCharger ? "with Charger " : "") + "+ GST 18%";
+};
 
 window.PRODUCTS = [
   {
-    id: "lsb-48v-30ah",
-    name: "Lithium Scooter Battery 48V 30Ah",
-    category: "Lithium Scooter Batteries",
-    voltage: "48V",
-    capacity: "30Ah",
-    chemistry: "NMC",
-    description:
-      "Compact, lightweight lithium battery pack designed for urban electric scooters. Sample specification — awaiting verified company data.",
-    applications: ["Electric Scooters", "Two-Wheeler EVs"],
-    features: [
-      "Lightweight portable enclosure with carry handle",
-      "Integrated Battery Management System (BMS) protection",
-      "Consistent voltage delivery across operating cycles",
-      "Custom connector options on request",
+    "id": "lsb-60v-32ah",
+    "name": "Lithium Scooter Battery 60V 32Ah",
+    "category": "Lithium Scooter Batteries",
+    "voltage": "60V",
+    "capacity": "32Ah",
+    "chemistry": "LFP",
+    "price": 26000,
+    "priceWithCharger": false,
+    "description": "SR INDUSTRIES 60V 32Ah LiFePO₄ (LFP) lithium battery for electric scooters. Long cycle life, built-in BMS protection and a 2 Year Warranty.",
+    "applications": [
+      "Electric Scooters",
+      "Two-Wheeler EVs"
     ],
-    specs: {
-      "Nominal Voltage": "48V (Sample)",
-      "Rated Capacity": "30Ah (Sample)",
-      "Cell Chemistry": "NMC (Sample)",
-      "Protection": "Overcharge, over-discharge & short-circuit BMS (Sample)",
-      "Specification Status": "Sample Data — Confirm via Enquiry",
+    "features": [
+      "LFP (LiFePO₄) chemistry — safe, long cycle life",
+      "Integrated BMS protection (OV / UV / OC / OT)",
+      "Rugged, durable enclosure",
+      "2 Year Warranty with support"
+    ],
+    "specs": {
+      "Nominal Voltage": "60V",
+      "Rated Capacity": "32Ah",
+      "Cell Chemistry": "LFP (LiFePO₄)",
+      "Protection": "BMS: Overcharge, Over-discharge, Over-current & Over-temperature",
+      "Warranty": "2 Years"
     },
-    image: "assets/images/products/scooter-battery.jpg",
-    gallery: ["assets/images/products/scooter-battery.jpg", "assets/images/products/scooter-battery-detail.jpg"],
-    warranty: "Warranty terms to be confirmed on official quotation",
+    "image": "assets/images/products/lsb-60v-32ah.jpeg",
+    "gallery": [
+      "assets/images/products/lsb-60v-32ah.jpeg"
+    ],
+    "warranty": "2 Years Warranty"
   },
   {
-    id: "lsb-60v-40ah",
-    name: "Lithium Scooter Battery 60V 40Ah",
-    category: "Lithium Scooter Batteries",
-    voltage: "60V",
-    capacity: "40Ah",
-    chemistry: "NMC",
-    description:
-      "High-capacity 60V scooter battery pack engineered for extended city commuting range. Sample specification — awaiting verified company data.",
-    applications: ["Electric Scooters", "Commercial Delivery Two-Wheelers"],
-    features: [
-      "High energy density pack architecture",
-      "Thermal and cell-balancing BMS protection",
-      "Durable industrial housing",
+    "id": "lsb-48v-30ah",
+    "name": "Lithium Scooter Battery 48V 30Ah",
+    "category": "Lithium Scooter Batteries",
+    "voltage": "48V",
+    "capacity": "30Ah",
+    "chemistry": "LFP",
+    "price": 23500,
+    "priceWithCharger": false,
+    "description": "SR INDUSTRIES 48V 30Ah LiFePO₄ (LFP) lithium battery for electric scooters. Long cycle life, built-in BMS protection and a 2 Year Warranty.",
+    "applications": [
+      "Electric Scooters",
+      "Two-Wheeler EVs"
     ],
-    specs: {
-      "Nominal Voltage": "60V (Sample)",
-      "Rated Capacity": "40Ah (Sample)",
-      "Cell Chemistry": "NMC (Sample)",
-      "Protection": "Integrated Smart BMS (Sample)",
-      "Specification Status": "Sample Data — Confirm via Enquiry",
+    "features": [
+      "LFP (LiFePO₄) chemistry — safe, long cycle life",
+      "Integrated BMS protection (OV / UV / OC / OT)",
+      "Rugged, durable enclosure",
+      "2 Year Warranty with support"
+    ],
+    "specs": {
+      "Nominal Voltage": "48V",
+      "Rated Capacity": "30Ah",
+      "Cell Chemistry": "LFP (LiFePO₄)",
+      "Protection": "BMS: Overcharge, Over-discharge, Over-current & Over-temperature",
+      "Warranty": "2 Years"
     },
-    image: "assets/images/products/scooter-60v.jpg",
-    gallery: ["assets/images/products/scooter-60v.jpg", "assets/images/products/scooter-60v-detail.jpg"],
-    warranty: "Warranty terms to be confirmed on official quotation",
+    "image": "assets/images/products/lsb-48v-30ah.jpeg",
+    "gallery": [
+      "assets/images/products/lsb-48v-30ah.jpeg"
+    ],
+    "warranty": "2 Years Warranty"
   },
   {
-    id: "erb-60v-100ah",
-    name: "E-Rickshaw Battery 60V 100Ah",
-    category: "E-Rickshaw Batteries",
-    voltage: "60V",
-    capacity: "100Ah",
-    chemistry: "LFP",
-    description:
-      "Heavy-duty LFP battery pack built for passenger and cargo e-rickshaws. Sample specification — awaiting verified company data.",
-    applications: ["E-Rickshaws", "Three-Wheeler EVs"],
-    features: [
-      "Rugged metal enclosure for daily road conditions",
-      "Thermal stability of LFP chemistry",
-      "High-current BMS protection & balancing",
+    "id": "lsb-60v-40ah",
+    "name": "Lithium Scooter Battery 60V 40Ah",
+    "category": "Lithium Scooter Batteries",
+    "voltage": "60V",
+    "capacity": "40Ah",
+    "chemistry": "LFP",
+    "price": 22000,
+    "priceWithCharger": false,
+    "description": "SR INDUSTRIES 60V 40Ah LiFePO₄ (LFP) lithium battery for electric scooters. Long cycle life, built-in BMS protection and a 2 Year Warranty.",
+    "applications": [
+      "Electric Scooters",
+      "Two-Wheeler EVs"
     ],
-    specs: {
-      "Nominal Voltage": "60V (Sample)",
-      "Rated Capacity": "100Ah (Sample)",
-      "Cell Chemistry": "LFP (LiFePO4) (Sample)",
-      "Enclosure": "Heavy-duty powder-coated casing (Sample)",
-      "Specification Status": "Sample Data — Confirm via Enquiry",
+    "features": [
+      "LFP (LiFePO₄) chemistry — safe, long cycle life",
+      "Integrated BMS protection (OV / UV / OC / OT)",
+      "Rugged, durable enclosure",
+      "2 Year Warranty with support"
+    ],
+    "specs": {
+      "Nominal Voltage": "60V",
+      "Rated Capacity": "40Ah",
+      "Cell Chemistry": "LFP (LiFePO₄)",
+      "Protection": "BMS: Overcharge, Over-discharge, Over-current & Over-temperature",
+      "Warranty": "2 Years"
     },
-    image: "assets/images/products/erickshaw-battery.jpg",
-    gallery: ["assets/images/products/erickshaw-battery.jpg", "assets/images/products/erickshaw-battery-detail.jpg"],
-    warranty: "Warranty terms to be confirmed on official quotation",
+    "image": "assets/images/products/lsb-60v-40ah.jpeg",
+    "gallery": [
+      "assets/images/products/lsb-60v-40ah.jpeg"
+    ],
+    "warranty": "2 Years Warranty"
   },
   {
-    id: "erb-72v-105ah",
-    name: "E-Rickshaw Battery 72V 105Ah",
-    category: "E-Rickshaw Batteries",
-    voltage: "72V",
-    capacity: "105Ah",
-    chemistry: "LFP",
-    description:
-      "Extended-range 72V LFP battery pack for heavy-duty three-wheelers and commercial EV loaders. Sample specification — awaiting verified company data.",
-    applications: ["E-Rickshaws", "E-Loaders", "Electric Vehicles"],
-    features: [
-      "Extended route capacity",
-      "Integrated BMS with thermal monitoring",
-      "Heavy-duty terminal interface",
+    "id": "erb-48v-100ah",
+    "name": "E-Rickshaw Battery 48V 100Ah",
+    "category": "E-Rickshaw Batteries",
+    "voltage": "48V",
+    "capacity": "100Ah",
+    "chemistry": "LFP",
+    "price": 60000,
+    "priceWithCharger": false,
+    "description": "SR INDUSTRIES 48V 100Ah LiFePO₄ (LFP) lithium battery for e-rickshaws. Long cycle life, built-in BMS protection and a 2 Year Warranty.",
+    "applications": [
+      "E-Rickshaws",
+      "Electric 3-Wheelers"
     ],
-    specs: {
-      "Nominal Voltage": "72V (Sample)",
-      "Rated Capacity": "105Ah (Sample)",
-      "Cell Chemistry": "LFP (LiFePO4) (Sample)",
-      "Protection": "Multi-stage BMS Protection (Sample)",
-      "Specification Status": "Sample Data — Confirm via Enquiry",
+    "features": [
+      "LFP (LiFePO₄) chemistry — safe, long cycle life",
+      "Integrated BMS protection (OV / UV / OC / OT)",
+      "Rugged, durable enclosure",
+      "2 Year Warranty with support"
+    ],
+    "specs": {
+      "Nominal Voltage": "48V",
+      "Rated Capacity": "100Ah",
+      "Cell Chemistry": "LFP (LiFePO₄)",
+      "Energy": "5.12 kWh",
+      "Protection": "BMS: Overcharge, Over-discharge, Over-current & Over-temperature",
+      "Warranty": "2 Years"
     },
-    image: "assets/images/products/erickshaw-72v.jpg",
-    gallery: ["assets/images/products/erickshaw-72v.jpg", "assets/images/products/erickshaw-72v-detail.jpg"],
-    warranty: "Warranty terms to be confirmed on official quotation",
+    "image": "assets/images/products/erb-48v-100ah.png",
+    "gallery": [
+      "assets/images/products/erb-48v-100ah.png"
+    ],
+    "warranty": "2 Years Warranty"
   },
   {
-    id: "lfp-3.2v-100ah",
-    name: "LFP Prismatic Cell 3.2V 100Ah",
-    category: "LFP Battery Cells",
-    voltage: "3.2V",
-    capacity: "100Ah",
-    chemistry: "LFP",
-    description:
-      "Prismatic LiFePO4 battery cell suited for modular EV packs and stationary energy storage. Sample specification — awaiting verified company data.",
-    applications: ["Custom Battery Packs", "Solar Energy Storage", "EV Packs"],
-    features: [
-      "Prismatic aluminum shell form factor",
-      "Stable LFP thermal profile",
-      "Suitable for series & parallel pack assembly",
+    "id": "erb-51v-100ah",
+    "name": "E-Rickshaw Battery 51.2V 100Ah",
+    "category": "E-Rickshaw Batteries",
+    "voltage": "51.2V",
+    "capacity": "100Ah",
+    "chemistry": "LFP",
+    "price": 75000,
+    "priceWithCharger": false,
+    "description": "SR INDUSTRIES 51.2V 100Ah LiFePO₄ (LFP) lithium battery for e-rickshaws. Long cycle life, built-in BMS protection and a 2 Year Warranty.",
+    "applications": [
+      "E-Rickshaws",
+      "Electric 3-Wheelers"
     ],
-    specs: {
-      "Nominal Voltage": "3.2V (Sample)",
-      "Rated Capacity": "100Ah (Sample)",
-      "Cell Chemistry": "LFP (Sample)",
-      "Form Factor": "Prismatic (Sample)",
-      "Specification Status": "Sample Data — Confirm via Enquiry",
+    "features": [
+      "LFP (LiFePO₄) chemistry — safe, long cycle life",
+      "Integrated BMS protection (OV / UV / OC / OT)",
+      "Rugged, durable enclosure",
+      "2 Year Warranty with support"
+    ],
+    "specs": {
+      "Nominal Voltage": "51.2V",
+      "Rated Capacity": "100Ah",
+      "Cell Chemistry": "LFP (LiFePO₄)",
+      "Energy": "5.12 kWh",
+      "Protection": "BMS: Overcharge, Over-discharge, Over-current & Over-temperature",
+      "Warranty": "2 Years"
     },
-    image: "assets/images/products/prismatic-cells.jpg",
-    gallery: ["assets/images/products/prismatic-cells.jpg", "assets/images/products/prismatic-cells-detail.jpg"],
-    warranty: "Warranty terms to be confirmed on official quotation",
+    "image": "assets/images/products/erb-51v-100ah.jpeg",
+    "gallery": [
+      "assets/images/products/erb-51v-100ah.jpeg"
+    ],
+    "warranty": "2 Years Warranty"
   },
   {
-    id: "lfp-3.2v-280ah",
-    name: "LFP Prismatic Cell 3.2V 280Ah",
-    category: "LFP Battery Cells",
-    voltage: "3.2V",
-    capacity: "280Ah",
-    chemistry: "LFP",
-    description:
-      "High-capacity 280Ah prismatic LFP cell for solar banks, industrial storage, and heavy EV architectures. Sample specification — awaiting verified company data.",
-    applications: ["Solar Energy Storage", "Industrial Equipment", "Smart Energy Projects"],
-    features: [
-      "High-capacity prismatic architecture",
-      "Designed for deep-cycle storage systems",
-      "Busbar-ready terminal studs",
+    "id": "lsb-60v-30ah-a",
+    "name": "EV Scooter Battery 60V 30Ah (Model A)",
+    "category": "Lithium Scooter Batteries",
+    "voltage": "60V",
+    "capacity": "30Ah",
+    "chemistry": "LFP",
+    "price": 23000,
+    "priceWithCharger": true,
+    "description": "SR INDUSTRIES 60V 30Ah LiFePO₄ (LFP) lithium battery for electric scooters. Long cycle life, built-in BMS protection and a 2 Year Warranty.",
+    "applications": [
+      "Electric Scooters",
+      "Two-Wheeler EVs"
     ],
-    specs: {
-      "Nominal Voltage": "3.2V (Sample)",
-      "Rated Capacity": "280Ah (Sample)",
-      "Cell Chemistry": "LFP (Sample)",
-      "Form Factor": "Prismatic (Sample)",
-      "Specification Status": "Sample Data — Confirm via Enquiry",
+    "features": [
+      "LFP (LiFePO₄) chemistry — safe, long cycle life",
+      "Integrated BMS protection (OV / UV / OC / OT)",
+      "Rugged, durable enclosure",
+      "2 Year Warranty with support"
+    ],
+    "specs": {
+      "Nominal Voltage": "60V",
+      "Rated Capacity": "30Ah",
+      "Cell Chemistry": "LFP (LiFePO₄)",
+      "Energy": "1.80 kWh",
+      "Protection": "BMS: Overcharge, Over-discharge, Over-current & Over-temperature",
+      "Included": "Battery + Charger",
+      "Warranty": "2 Years"
     },
-    image: "assets/images/products/lfp-280ah.jpg",
-    gallery: ["assets/images/products/lfp-280ah.jpg", "assets/images/products/lfp-280ah-detail.jpg"],
-    warranty: "Warranty terms to be confirmed on official quotation",
+    "image": "assets/images/products/lsb-60v-30ah-a.jpeg",
+    "gallery": [
+      "assets/images/products/lsb-60v-30ah-a.jpeg"
+    ],
+    "warranty": "2 Years Warranty"
   },
   {
-    id: "nmc-3.7v-50ah",
-    name: "NMC Prismatic Cell 3.7V 50Ah",
-    category: "NMC Battery Cells",
-    voltage: "3.7V",
-    capacity: "50Ah",
-    chemistry: "NMC",
-    description:
-      "High energy-density NMC prismatic cell for weight-sensitive electric mobility packs. Sample specification — awaiting verified company data.",
-    applications: ["Electric Scooters", "Custom EV Battery Packs"],
-    features: [
-      "High energy-to-weight ratio",
-      "Compact prismatic geometry",
-      "Suitable for multi-series EV assemblies",
+    "id": "lsb-60v-30ah-b",
+    "name": "EV Scooter Battery 60V 30Ah (Model B)",
+    "category": "Lithium Scooter Batteries",
+    "voltage": "60V",
+    "capacity": "30Ah",
+    "chemistry": "LFP",
+    "price": 27000,
+    "priceWithCharger": true,
+    "description": "SR INDUSTRIES 60V 30Ah LiFePO₄ (LFP) lithium battery for electric scooters. Long cycle life, built-in BMS protection and a 2 Year Warranty.",
+    "applications": [
+      "Electric Scooters",
+      "Two-Wheeler EVs"
     ],
-    specs: {
-      "Nominal Voltage": "3.7V (Sample)",
-      "Rated Capacity": "50Ah (Sample)",
-      "Cell Chemistry": "NMC (Sample)",
-      "Form Factor": "Prismatic (Sample)",
-      "Specification Status": "Sample Data — Confirm via Enquiry",
+    "features": [
+      "LFP (LiFePO₄) chemistry — safe, long cycle life",
+      "Integrated BMS protection (OV / UV / OC / OT)",
+      "Rugged, durable enclosure",
+      "2 Year Warranty with support"
+    ],
+    "specs": {
+      "Nominal Voltage": "60V",
+      "Rated Capacity": "30Ah",
+      "Cell Chemistry": "LFP (LiFePO₄)",
+      "Energy": "1.80 kWh",
+      "Protection": "BMS: Overcharge, Over-discharge, Over-current & Over-temperature",
+      "Included": "Battery + Charger",
+      "Warranty": "2 Years"
     },
-    image: "assets/images/products/nmc-cells.png",
-    gallery: ["assets/images/products/nmc-cells.png", "assets/images/products/nmc-cells-detail.jpg"],
-    warranty: "Warranty terms to be confirmed on official quotation",
+    "image": "assets/images/products/lsb-60v-30ah-b.jpeg",
+    "gallery": [
+      "assets/images/products/lsb-60v-30ah-b.jpeg"
+    ],
+    "warranty": "2 Years Warranty"
   },
   {
-    id: "nmc-3.7v-100ah",
-    name: "NMC Prismatic Cell 3.7V 100Ah",
-    category: "NMC Battery Cells",
-    voltage: "3.7V",
-    capacity: "100Ah",
-    chemistry: "NMC",
-    description:
-      "High-output 100Ah NMC prismatic cell engineered for compact high-voltage EV powertrains. Sample specification — awaiting verified company data.",
-    applications: ["Electric Vehicles", "EV Power Systems"],
-    features: [
-      "High energy density",
-      "Consistent discharge performance",
-      "Modular pack compatibility",
+    "id": "erb-48v-200ah",
+    "name": "E-Rickshaw Battery Pack 48V 200Ah",
+    "category": "E-Rickshaw Batteries",
+    "voltage": "48V",
+    "capacity": "200Ah",
+    "chemistry": "LFP",
+    "price": 120000,
+    "priceWithCharger": false,
+    "description": "SR INDUSTRIES 48V 200Ah LiFePO₄ (LFP) lithium battery for e-rickshaws. Long cycle life, built-in BMS protection and a 2 Year Warranty.",
+    "applications": [
+      "E-Rickshaws",
+      "Electric 3-Wheelers"
     ],
-    specs: {
-      "Nominal Voltage": "3.7V (Sample)",
-      "Rated Capacity": "100Ah (Sample)",
-      "Cell Chemistry": "NMC (Sample)",
-      "Form Factor": "Prismatic (Sample)",
-      "Specification Status": "Sample Data — Confirm via Enquiry",
+    "features": [
+      "LFP (LiFePO₄) chemistry — safe, long cycle life",
+      "Integrated BMS protection (OV / UV / OC / OT)",
+      "Rugged, durable enclosure",
+      "2 Year Warranty with support"
+    ],
+    "specs": {
+      "Nominal Voltage": "48V",
+      "Rated Capacity": "200Ah",
+      "Cell Chemistry": "LFP (LiFePO₄)",
+      "Energy": "9.6 kWh (48V nominal) / 10.24 kWh (51.2V nominal)",
+      "Protection": "BMS: Overcharge, Over-discharge, Over-current & Over-temperature",
+      "Warranty": "2 Years"
     },
-    image: "assets/images/products/nmc-100ah.jpg",
-    gallery: ["assets/images/products/nmc-100ah.jpg", "assets/images/products/nmc-100ah-detail.jpg"],
-    warranty: "Warranty terms to be confirmed on official quotation",
+    "image": "assets/images/products/erb-48v-200ah.jpeg",
+    "gallery": [
+      "assets/images/products/erb-48v-200ah.jpeg"
+    ],
+    "warranty": "2 Years Warranty"
+  },
+  {
+    "id": "lsb-60v-45ah",
+    "name": "EV Scooter Battery 60V 45Ah",
+    "category": "Lithium Scooter Batteries",
+    "voltage": "60V",
+    "capacity": "45Ah",
+    "chemistry": "LFP",
+    "price": 32000,
+    "priceWithCharger": true,
+    "description": "SR INDUSTRIES 60V 45Ah LiFePO₄ (LFP) lithium battery for electric scooters. Long cycle life, built-in BMS protection and a 2 Year Warranty.",
+    "applications": [
+      "Electric Scooters",
+      "Two-Wheeler EVs"
+    ],
+    "features": [
+      "LFP (LiFePO₄) chemistry — safe, long cycle life",
+      "Integrated BMS protection (OV / UV / OC / OT)",
+      "Rugged, durable enclosure",
+      "2 Year Warranty with support"
+    ],
+    "specs": {
+      "Nominal Voltage": "60V",
+      "Rated Capacity": "45Ah",
+      "Cell Chemistry": "LFP (LiFePO₄)",
+      "Energy": "2.70 kWh",
+      "Protection": "BMS: Overcharge, Over-discharge, Over-current & Over-temperature",
+      "Included": "Battery + Charger",
+      "Warranty": "2 Years"
+    },
+    "image": "assets/images/products/lsb-60v-45ah.jpeg",
+    "gallery": [
+      "assets/images/products/lsb-60v-45ah.jpeg"
+    ],
+    "warranty": "2 Years Warranty"
+  },
+  {
+    "id": "lsb-72v-30ah",
+    "name": "EV Scooter Battery 72V 30Ah",
+    "category": "Lithium Scooter Batteries",
+    "voltage": "72V",
+    "capacity": "30Ah",
+    "chemistry": "LFP",
+    "price": 30500,
+    "priceWithCharger": true,
+    "description": "SR INDUSTRIES 72V 30Ah LiFePO₄ (LFP) lithium battery for electric scooters. Long cycle life, built-in BMS protection and a 2 Year Warranty.",
+    "applications": [
+      "Electric Scooters",
+      "Two-Wheeler EVs"
+    ],
+    "features": [
+      "LFP (LiFePO₄) chemistry — safe, long cycle life",
+      "Integrated BMS protection (OV / UV / OC / OT)",
+      "Rugged, durable enclosure",
+      "2 Year Warranty with support"
+    ],
+    "specs": {
+      "Nominal Voltage": "72V",
+      "Rated Capacity": "30Ah",
+      "Cell Chemistry": "LFP (LiFePO₄)",
+      "Energy": "2.16 kWh",
+      "Protection": "BMS: Overcharge, Over-discharge, Over-current & Over-temperature",
+      "Included": "Battery + Charger",
+      "Warranty": "2 Years"
+    },
+    "image": "assets/images/products/lsb-72v-30ah.jpeg",
+    "gallery": [
+      "assets/images/products/lsb-72v-30ah.jpeg"
+    ],
+    "warranty": "2 Years Warranty"
   },
   {
     id: "cbp-custom",
@@ -230,99 +369,13 @@ window.PRODUCTS = [
     voltage: "Custom",
     capacity: "Custom",
     chemistry: "LFP / NMC",
-    description:
-      "Application-engineered lithium battery pack built to your exact voltage, capacity, enclosure dimensions, and BMS requirements.",
-    applications: ["Industrial Equipment", "Electric Vehicles", "Solar Storage", "Smart Energy"],
-    features: [
-      "Tailored voltage & Ah capacity configuration",
-      "Choice of LFP or NMC cell chemistry",
-      "Custom BMS & communication interface options",
-    ],
-    specs: {
-      "Voltage Range": "24V to 96V+ (Custom)",
-      "Capacity": "Configured per requirement",
-      "Cell Chemistry": "LFP or NMC",
-      "Enclosure": "Custom sheet metal / ABS / aluminum",
-      "Specification Status": "Built to Customer Requirements",
-    },
+    price: 0,
+    description: "Tailor-made lithium battery packs built to your voltage, capacity and enclosure needs. Share your requirement for a quotation.",
+    applications: ["Industrial Equipment", "Solar & Energy Storage", "Custom EVs"],
+    features: ["Custom voltage & capacity", "BMS tuned to your application", "2 Year Warranty"],
+    specs: { "Voltage / Capacity": "As per requirement", "Cell Chemistry": "LFP or NMC", "Warranty": "2 Years" },
     image: "assets/images/products/custom-pack.jpg",
     gallery: ["assets/images/products/custom-pack.jpg", "assets/images/products/custom-pack-detail.jpg"],
-    warranty: "Warranty terms confirmed per custom project agreement",
-  },
-  {
-    id: "evps-48v-100ah",
-    name: "Integrated EV Power System 48V 100Ah",
-    category: "EV Power Systems",
-    voltage: "48V",
-    capacity: "100Ah",
-    chemistry: "LFP",
-    description:
-      "Integrated EV power module combining lithium pack architecture, BMS telemetry, and industrial power distribution. Sample specification — awaiting verified company data.",
-    applications: ["Electric Vehicles", "Utility EVs", "Industrial Mobility"],
-    features: [
-      "Modular power unit integration",
-      "Smart BMS protection & diagnostics",
-      "Vibration-resistant industrial mounting",
-    ],
-    specs: {
-      "Nominal Voltage": "48V (Sample)",
-      "Rated Capacity": "100Ah (Sample)",
-      "Cell Chemistry": "LFP (Sample)",
-      "Integration": "Pack + BMS + Power Interface (Sample)",
-      "Specification Status": "Sample Data — Confirm via Enquiry",
-    },
-    image: "assets/images/products/ev-power.jpg",
-    gallery: ["assets/images/products/ev-power.jpg", "assets/images/products/ev-power-detail.jpg"],
-    warranty: "Warranty terms to be confirmed on official quotation",
-  },
-  {
-    id: "acc-bms-48v",
-    name: "Smart Battery Management System (BMS) 48V",
-    category: "Battery Accessories",
-    voltage: "48V",
-    capacity: "N/A",
-    chemistry: "LFP / NMC",
-    description:
-      "Smart BMS protection module providing over-voltage, under-voltage, over-current, and thermal safeguards. Sample specification — awaiting verified company data.",
-    applications: ["Custom Battery Packs", "EV Battery Assembly"],
-    features: [
-      "Cell voltage balancing",
-      "Temperature & short-circuit protection",
-      "Compact aluminum heatsink design",
-    ],
-    specs: {
-      "System Voltage": "48V (Sample)",
-      "Compatibility": "LFP / NMC configurations (Sample)",
-      "Protections": "Overcharge, Over-discharge, Overcurrent, Thermal (Sample)",
-      "Specification Status": "Sample Data — Confirm via Enquiry",
-    },
-    image: "assets/images/products/bms-48v.jpg",
-    gallery: ["assets/images/products/bms-48v.jpg", "assets/images/products/bms-48v-detail.jpg"],
-    warranty: "Warranty terms to be confirmed on official quotation",
-  },
-  {
-    id: "acc-charger-60v",
-    name: "Industrial EV Lithium Charger 60V",
-    category: "Battery Accessories",
-    voltage: "60V",
-    capacity: "N/A",
-    chemistry: "LFP / NMC",
-    description:
-      "Dedicated lithium battery charger with CC/CV charging profile and safety cut-off protection. Sample specification — awaiting verified company data.",
-    applications: ["EV Charging", "Scooter & E-Rickshaw Fleets"],
-    features: [
-      "CC/CV smart lithium charging stages",
-      "Reverse polarity & surge protection",
-      "Active cooling fan enclosure",
-    ],
-    specs: {
-      "Output Voltage": "60V (Sample)",
-      "Charging Mode": "CC/CV Automatic Cut-off (Sample)",
-      "Cooling": "Active fan-cooled casing (Sample)",
-      "Specification Status": "Sample Data — Confirm via Enquiry",
-    },
-    image: "assets/images/products/charger-60v.jpg",
-    gallery: ["assets/images/products/charger-60v.jpg", "assets/images/products/charger-60v-detail.jpg"],
-    warranty: "Warranty terms to be confirmed on official quotation",
+    warranty: "2 Years Warranty",
   },
 ];

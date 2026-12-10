@@ -9,9 +9,9 @@ const COMPANY_CONFIG = {
   businessCategory: "Lithium Battery Solutions & EV Power Systems",
 
   // Replace placeholders with official company contact details before deployment
-  email: "ADD_OFFICIAL_EMAIL@srindustries.com",
-  phone: "ADD_OFFICIAL_PHONE",
-  whatsapp: "ADD_COUNTRY_CODE_AND_NUMBER", // Digits only with country code, e.g. 9198XXXXXXXX
+  email: "srindustries072@gmail.com",
+  phone: "+91 98018 42310",
+  whatsapp: "919801842310", // Digits only with country code, e.g. 9198XXXXXXXX
 
   address:
     "Karounha, P.O. Kumarkhat, Ladania, Jaynagar Road, Madhubani, Bihar – 847232, India",
