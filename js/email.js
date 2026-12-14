@@ -30,7 +30,7 @@
 
   window.getEmailSubject = function (type) {
     const map = {
-      General: "New General Enquiry – SR INDUSTRIES",
+      General: "New General Business Enquiry – SR INDUSTRIES",
       Product: "New Product Enquiry – SR INDUSTRIES",
       Custom: "New Custom Battery Enquiry – SR INDUSTRIES",
       Bulk: "New Bulk Order Enquiry – SR INDUSTRIES",
@@ -73,24 +73,48 @@
       .join("\n");
   };
 
+  window.friendlyEmailError = function (err) {
+    const status = err && err.status;
+    const text = (err && (err.text || err.message)) || "";
+    if (status === 403 || /origin|domain|forbidden/i.test(text))
+      return "This website address is not allowed to send email yet. Please use WhatsApp or email us directly.";
+    if (status === 429) return "Too many requests. Please wait a minute and try again.";
+    if (status === 400 || status === 412)
+      return "The email service rejected the request. Please use WhatsApp or email us directly.";
+    if (/network|failed to fetch|timeout/i.test(text) || status === 0)
+      return "Network problem. Check your connection and try again.";
+    return text || "Email could not be sent.";
+  };
+
   window.sendEnquiryEmail = async function (payload) {
     if (typeof emailjs === "undefined") {
-      throw new Error("EmailJS SDK failed to load. Check internet connection.");
+      throw new Error("Email service failed to load. Check your internet connection.");
     }
     if (!window.isEmailJSConfigured()) {
-      throw new Error(
-        "EmailJS credentials are not configured in js/config.js. See EMAILJS_SETUP.md."
-      );
+      throw new Error("Email sending is not set up yet. Please use WhatsApp or email srindustries072@gmail.com.");
     }
-
     const cfg = COMPANY_CONFIG.emailjs;
     const enrichedPayload = Object.assign({}, payload, {
-      to_email: COMPANY_CONFIG.email,
+      to_email: COMPANY_CONFIG.email, // informational; the recipient is fixed inside the EmailJS template
+      reply_to: payload.customer_email || "",
+      from_name: payload.customer_name || "Website visitor",
       formatted_details: window.buildEmailDetailsText(payload),
     });
-
-    return emailjs.send(cfg.serviceId, cfg.templateId, enrichedPayload, {
-      publicKey: cfg.publicKey,
+    let timer;
+    const timeout = new Promise((_, rej) => {
+      timer = setTimeout(() => rej({ status: 0, text: "timeout" }), 20000);
     });
+    try {
+      const res = await Promise.race([
+        emailjs.send(cfg.serviceId, cfg.templateId, enrichedPayload, { publicKey: cfg.publicKey }),
+        timeout,
+      ]);
+      if (!res || res.status !== 200) throw { status: res && res.status, text: "Email service did not accept the request." };
+      return res;
+    } catch (err) {
+      throw new Error(window.friendlyEmailError(err));
+    } finally {
+      clearTimeout(timer);
+    }
   };
 })();

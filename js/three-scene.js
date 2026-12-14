@@ -50,16 +50,16 @@
   container.appendChild(renderer.domElement);
 
   // Lighting
-  scene.add(new THREE.AmbientLight(0xdbeeff, 0.75));
-  const keyLight = new THREE.DirectionalLight(0x13b7b0, 1.6);
+  scene.add(new THREE.AmbientLight(0xfff1e8, 0.75));
+  const keyLight = new THREE.DirectionalLight(0xff8a3d, 1.6);
   keyLight.position.set(5, 6, 5);
   scene.add(keyLight);
 
-  const rimLight = new THREE.PointLight(0x0877d9, 2.2, 18);
+  const rimLight = new THREE.PointLight(0xf26a1b, 2.2, 18);
   rimLight.position.set(-4.5, 2.5, 3.5);
   scene.add(rimLight);
 
-  const glowLight = new THREE.PointLight(0x13b7b0, 1.8, 14);
+  const glowLight = new THREE.PointLight(0xff8a3d, 1.8, 14);
   glowLight.position.set(2.5, -1.5, 3);
   scene.add(glowLight);
 
@@ -69,24 +69,24 @@
   // 1. LARGE LITHIUM BATTERY PACK
   const battery = new THREE.Group();
   const navyMat = new THREE.MeshStandardMaterial({
-    color: 0x073b78,
+    color: 0x111111,
     metalness: 0.65,
     roughness: 0.3,
   });
   const darkMetalMat = new THREE.MeshStandardMaterial({
-    color: 0x041d42,
+    color: 0x0b0b0b,
     metalness: 0.7,
     roughness: 0.35,
   });
   const tealGlowMat = new THREE.MeshStandardMaterial({
-    color: 0x13b7b0,
-    emissive: 0x13b7b0,
+    color: 0xff8a3d,
+    emissive: 0xff8a3d,
     emissiveIntensity: 0.9,
     roughness: 0.2,
   });
   const electricGlowMat = new THREE.MeshStandardMaterial({
-    color: 0x0877d9,
-    emissive: 0x0877d9,
+    color: 0xf26a1b,
+    emissive: 0xf26a1b,
     emissiveIntensity: 0.55,
     metalness: 0.4,
     roughness: 0.25,
@@ -225,7 +225,7 @@
     const ring = new THREE.Mesh(
       new THREE.TorusGeometry(radius, 0.025, 10, isMobile ? 60 : 96),
       new THREE.MeshBasicMaterial({
-        color: idx === 0 ? 0x13b7b0 : 0x0877d9,
+        color: idx === 0 ? 0xff8a3d : 0xf26a1b,
         transparent: true,
         opacity: 0.72,
       })
@@ -246,7 +246,7 @@
   const pGeo = new THREE.BufferGeometry();
   pGeo.setAttribute("position", new THREE.BufferAttribute(positions, 3));
   const pMat = new THREE.PointsMaterial({
-    color: 0x4de6df,
+    color: 0xffb27a,
     size: 0.055,
     transparent: true,
     opacity: 0.85,

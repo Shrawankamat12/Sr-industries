@@ -67,6 +67,24 @@
     return true;
   }
 
+  const PAGE_LOADED = Date.now();
+  const RATE_KEY = "sr_enquiry_log";
+  function rateLimited() {
+    try {
+      const now = Date.now();
+      const log = JSON.parse(localStorage.getItem(RATE_KEY) || "[]").filter((t) => now - t < 600000);
+      return log.length >= 5;
+    } catch (_) { return false; }
+  }
+  function recordSubmit() {
+    try {
+      const now = Date.now();
+      const log = JSON.parse(localStorage.getItem(RATE_KEY) || "[]").filter((t) => now - t < 600000);
+      log.push(now);
+      localStorage.setItem(RATE_KEY, JSON.stringify(log));
+    } catch (_) {}
+  }
+
   function bindForm(form) {
     if (form.dataset.bound === "true") return;
     form.dataset.bound = "true";
@@ -155,6 +173,16 @@
         return;
       }
 
+      // Bots submit instantly: require a few seconds on the page
+      if (Date.now() - PAGE_LOADED < 3000) {
+        setStatus("Please take a moment to review your details, then submit again.", "error");
+        return;
+      }
+      if (rateLimited()) {
+        setStatus("Too many enquiries from this browser. Please wait a few minutes or use WhatsApp.", "error");
+        return;
+      }
+
       if (!validateAll()) {
         setStatus("Please correct the highlighted fields before submitting.", "error");
         return;
@@ -234,6 +262,8 @@
         emailErr = err && err.message ? err.message : "Email delivery failed.";
       }
 
+      if (emailOK) recordSubmit();
+
       if (isNewsletter) {
         if (emailOK) {
           lastSubmitFingerprint = fingerprint;
@@ -282,7 +312,7 @@
           ? "WhatsApp has been opened with your pre-filled enquiry — please press <strong>Send</strong> inside WhatsApp to send the WhatsApp message."
           : "Your browser blocked the automatic WhatsApp tab. Please click <strong>Open WhatsApp Enquiry</strong> below and press Send inside WhatsApp.";
         setStatus(
-          `<strong>Email delivered!</strong> Your enquiry has been emailed to ${escapeHtml(COMPANY_CONFIG.name)}. ${waNote}${actionsHtml}`,
+          `<strong>Enquiry sent.</strong> Your enquiry has been emailed to ${escapeHtml(COMPANY_CONFIG.name)}. ${waNote}${actionsHtml}`,
           "success"
         );
         form.reset();

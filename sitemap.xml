@@ -1,19 +1,257 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://srindustries.com/</loc><priority>1.0</priority></url>
-  <url><loc>https://srindustries.com/about.html</loc><priority>0.9</priority></url>
-  <url><loc>https://srindustries.com/products.html</loc><priority>0.9</priority></url>
-  <url><loc>https://srindustries.com/product-details.html</loc><priority>0.8</priority></url>
-  <url><loc>https://srindustries.com/custom-solutions.html</loc><priority>0.8</priority></url>
-  <url><loc>https://srindustries.com/quality-testing.html</loc><priority>0.7</priority></url>
-  <url><loc>https://srindustries.com/applications.html</loc><priority>0.7</priority></url>
-  <url><loc>https://srindustries.com/gallery.html</loc><priority>0.6</priority></url>
-  <url><loc>https://srindustries.com/dealer-registration.html</loc><priority>0.7</priority></url>
-  <url><loc>https://srindustries.com/contact.html</loc><priority>0.9</priority></url>
-  <url><loc>https://srindustries.com/faq.html</loc><priority>0.6</priority></url>
-  <url><loc>https://srindustries.com/privacy-policy.html</loc><priority>0.3</priority></url>
-  <url><loc>https://srindustries.com/terms.html</loc><priority>0.3</priority></url>
-  <url><loc>https://srindustries.com/shipping-policy.html</loc><priority>0.3</priority></url>
-  <url><loc>https://srindustries.com/return-policy.html</loc><priority>0.3</priority></url>
-  <url><loc>https://srindustries.com/warranty.html</loc><priority>0.3</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://srindustriesbattery.com/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-ev-charging-and-battery-swap-station.webp</image:loc>
+      <image:caption>SR INDUSTRIES solar-powered EV charging and battery swap station concept</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-og-image.jpg</image:loc>
+      <image:caption>SR INDUSTRIES lithium battery and EV power solutions</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/about.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-lithium-battery-manufacturing-facility.webp</image:loc>
+      <image:caption>SR INDUSTRIES lithium battery assembly and testing floor</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/products.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/custom-solutions.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/quality-testing.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-bms-quality-engineering-lab.webp</image:loc>
+      <image:caption>SR INDUSTRIES BMS quality engineering</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/applications.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/gallery.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-ev-scooter-lithium-battery-60v-32ah.webp</image:loc>
+      <image:caption>SR INDUSTRIES EV Scooter Lithium Battery 60V 32Ah LiFePO4 (LFP)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-ev-scooter-lithium-battery-60v-40ah.webp</image:loc>
+      <image:caption>SR INDUSTRIES EV Scooter Lithium Battery 60V 40Ah LiFePO4 (LFP)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-e-rickshaw-lithium-battery-48v-100ah.webp</image:loc>
+      <image:caption>SR INDUSTRIES E-Rickshaw Lithium Battery 48V 100Ah LiFePO4 (LFP)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-e-rickshaw-lithium-battery-51-2v-100ah.webp</image:loc>
+      <image:caption>SR INDUSTRIES E-Rickshaw Lithium Battery 51.2V 100Ah LiFePO4 (LFP)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-ev-scooter-lithium-battery-60v-45ah.webp</image:loc>
+      <image:caption>SR INDUSTRIES EV Scooter Lithium Battery 60V 45Ah LiFePO4 (LFP)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-ev-power-system-72v-100ah.webp</image:loc>
+      <image:caption>SR INDUSTRIES EV Power Systems lithium battery pack 72V 100Ah LiFePO4 (LFP)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-lfp-prismatic-battery-cells-3-2v-100ah.webp</image:loc>
+      <image:caption>SR INDUSTRIES LFP prismatic LiFePO4 battery cells 3.2V 100Ah</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-nmc-prismatic-battery-cells-3-7v-100ah.webp</image:loc>
+      <image:caption>SR INDUSTRIES NMC prismatic lithium-ion battery cells 3.7V 100Ah</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-smart-lithium-battery-charger-60v-72v-10a.webp</image:loc>
+      <image:caption>SR INDUSTRIES smart lithium battery charger 60V 10A and 72V 10A for EV scooters and e-rickshaws</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-custom-lithium-battery-pack.webp</image:loc>
+      <image:caption>SR INDUSTRIES custom lithium battery pack, 24V-96V, LiFePO4 / NMC options</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-lithium-battery-manufacturing-facility.webp</image:loc>
+      <image:caption>SR INDUSTRIES lithium battery assembly and testing floor</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-bms-quality-engineering-lab.webp</image:loc>
+      <image:caption>SR INDUSTRIES BMS quality engineering</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/dealer-registration.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/contact.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/faq.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/privacy-policy.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/terms.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/shipping-policy.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/return-policy.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/warranty.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/product-details.html?id=lsb-60v-32ah</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-ev-scooter-lithium-battery-60v-32ah.webp</image:loc>
+      <image:caption>SR INDUSTRIES EV Scooter Lithium Battery 60V 32Ah LiFePO4 (LFP)</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/product-details.html?id=lsb-48v-30ah</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/product-details.html?id=lsb-60v-40ah</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-ev-scooter-lithium-battery-60v-40ah.webp</image:loc>
+      <image:caption>SR INDUSTRIES EV Scooter Lithium Battery 60V 40Ah LiFePO4 (LFP)</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/product-details.html?id=erb-48v-100ah</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-e-rickshaw-lithium-battery-48v-100ah.webp</image:loc>
+      <image:caption>SR INDUSTRIES E-Rickshaw Lithium Battery 48V 100Ah LiFePO4 (LFP)</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/product-details.html?id=erb-51v-100ah</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-e-rickshaw-lithium-battery-51-2v-100ah.webp</image:loc>
+      <image:caption>SR INDUSTRIES E-Rickshaw Lithium Battery 51.2V 100Ah LiFePO4 (LFP)</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/product-details.html?id=lsb-60v-30ah-a</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/product-details.html?id=lsb-60v-30ah-b</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/product-details.html?id=erb-48v-200ah</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/product-details.html?id=lsb-60v-45ah</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-ev-scooter-lithium-battery-60v-45ah.webp</image:loc>
+      <image:caption>SR INDUSTRIES EV Scooter Lithium Battery 60V 45Ah LiFePO4 (LFP)</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/product-details.html?id=lsb-72v-30ah</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/product-details.html?id=evps-72v-100ah</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-ev-power-system-72v-100ah.webp</image:loc>
+      <image:caption>SR INDUSTRIES EV Power Systems lithium battery pack 72V 100Ah LiFePO4 (LFP)</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/product-details.html?id=lfp-cell-3v2-100ah</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-lfp-prismatic-battery-cells-3-2v-100ah.webp</image:loc>
+      <image:caption>SR INDUSTRIES LFP prismatic LiFePO4 battery cells 3.2V 100Ah</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/product-details.html?id=nmc-cell-3v7-100ah</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-nmc-prismatic-battery-cells-3-7v-100ah.webp</image:loc>
+      <image:caption>SR INDUSTRIES NMC prismatic lithium-ion battery cells 3.7V 100Ah</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/product-details.html?id=chg-60v-72v-10a</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-smart-lithium-battery-charger-60v-72v-10a.webp</image:loc>
+      <image:caption>SR INDUSTRIES smart lithium battery charger 60V 10A and 72V 10A for EV scooters and e-rickshaws</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://srindustriesbattery.com/product-details.html?id=cbp-custom</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://srindustriesbattery.com/assets/images/sr/sr-industries-custom-lithium-battery-pack.webp</image:loc>
+      <image:caption>SR INDUSTRIES custom lithium battery pack, 24V-96V, LiFePO4 / NMC options</image:caption>
+    </image:image>
+  </url>
 </urlset>

@@ -1,0 +1,48 @@
+/* ============================================================
+   SR INDUSTRIES — BRAND LAYER (orange / black / white)
+   Loaded last. Presentation of original product photographs,
+   accessibility and small layout fixes only.
+============================================================ */
+:root{
+  --sr-orange:#f26a1b; --sr-orange-dark:#d9540b; --sr-black:#111111; --sr-white:#ffffff;
+}
+/* Original photographs: never stretch, never crop */
+img.photo-contain{object-fit:contain!important;background:#fff;mix-blend-mode:normal!important}
+.visual-frame img.photo-contain{max-height:540px;width:100%;height:auto}
+.app-img img.photo-contain,.category-img img.photo-contain,.gallery-thumb img.photo-contain{width:100%;height:100%;padding:10px}
+.category-img img,.product-card .product-image img{background:#fff}
+.category-img{background:#fff}
+.product-card .product-image{background:#fff}
+.product-card .product-image img{object-fit:contain}
+
+/* Hero artwork: supplied original banners */
+.hero-art-1{--art:url("../assets/images/sr/sr-industries-ev-charging-and-battery-swap-station.webp")!important;aspect-ratio:16/9!important}
+.hero-art-2{--art:url("../assets/images/sr/sr-industries-e-rickshaw-lithium-battery-51-2v-100ah.webp")!important;aspect-ratio:3/2!important}
+.hero-art-3{--art:url("../assets/images/sr/sr-industries-lithium-battery-manufacturing-facility.webp")!important;aspect-ratio:16/9!important}
+@media (max-width:900px){
+  .hero-banner-art{width:100%!important;right:0!important;opacity:.0}
+  .hero-banner-art.active{opacity:.18}
+}
+
+/* Keyboard focus */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--sr-orange);outline-offset:2px}
+/* Respect reduced motion */
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* No sideways scroll */
+html,body{max-width:100%;overflow-x:hidden}
+img{max-width:100%}
+
+/* Product highlight band on the homepage */
+.sr-highlights{background:#111;color:#fff;padding:72px 0}
+.sr-highlights h2{color:#fff}
+.sr-highlights .section-sub{color:#cfcfcf}
+.sr-highlight-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+.sr-highlight-grid a{display:block;background:#fff;border-radius:14px;overflow:hidden;border-bottom:4px solid var(--sr-orange)}
+.sr-highlight-grid img{display:block;width:100%;height:auto;aspect-ratio:7/10;object-fit:contain;background:#fff}
+.sr-highlight-grid span{display:block;padding:10px 14px;color:#111;font-weight:700;font-size:.9rem}
+@media (max-width:900px){.sr-highlight-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* Honeypot stays invisible but out of the layout */
+.honeypot{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}

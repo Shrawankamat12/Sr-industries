@@ -20,7 +20,7 @@
     padding: 24px 18px 40px;
     overflow-y: auto;
     transition: right 0.35s ease;
-    box-shadow: -12px 0 40px rgba(6, 38, 83, 0.16);
+    box-shadow: -12px 0 40px rgba(0, 0, 0, 0.16);
     z-index: 1200;
   }
 

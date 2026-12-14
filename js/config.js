@@ -9,6 +9,8 @@ const COMPANY_CONFIG = {
   businessCategory: "Lithium Battery Solutions & EV Power Systems",
 
   // Replace placeholders with official company contact details before deployment
+  website: "https://srindustriesbattery.com/",
+  // FINAL and ONLY enquiry mailbox. Do not change.
   email: "srindustries072@gmail.com",
   phone: "+91 98018 42310",
   whatsapp: "919801842310", // Digits only with country code, e.g. 9198XXXXXXXX
@@ -26,6 +28,8 @@ const COMPANY_CONFIG = {
     youtube: "#",
   },
 
+  // Paste the REAL values from your EmailJS dashboard (see EMAILJS_SETUP.md).
+  // These three are public by design. Never put private keys or passwords here.
   emailjs: {
     publicKey: "ADD_EMAILJS_PUBLIC_KEY",
     serviceId: "ADD_EMAILJS_SERVICE_ID",
