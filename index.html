@@ -835,7 +835,8 @@
       const wrap = document.getElementById("featured-products");
       if (!wrap || !window.PRODUCTS) return;
       const featuredIds = ["lsb-60v-32ah", "lsb-60v-45ah", "erb-48v-100ah", "erb-51v-100ah", "evps-72v-100ah", "cbp-custom"];
-      const featured = featuredIds.map((id) => window.PRODUCTS.find((x) => x.id === id)).filter(Boolean);
+      const picked = window.PRODUCTS.filter((x) => x.featured);
+      const featured = picked.length ? picked : featuredIds.map((id) => window.PRODUCTS.find((x) => x.id === id)).filter(Boolean);
 
       wrap.innerHTML = featured
         .map((p) => {
@@ -852,7 +853,7 @@
           return `
           <article class="product-card tilt-card">
             <div class="product-image">
-              <span class="product-badge">${p.category}</span><span class="warranty-chip">2 Years Warranty</span>
+              <span class="product-badge">${p.category}${p.availability && p.availability !== "In stock" ? " | " + p.availability : ""}</span>${p.warranty ? `<span class="warranty-chip">${p.warranty}</span>` : ""}
               <img src="${p.thumb || p.image}" alt="${p.imageAlt || p.name}" width="${p.imageWidth || 800}" height="${p.imageHeight || 600}" loading="lazy" decoding="async" />
             </div>
             <div class="product-info">

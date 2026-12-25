@@ -404,7 +404,7 @@
             return `
             <article class="product-card tilt-card">
               <div class="product-image">
-                <span class="product-badge">${p.category}</span><span class="warranty-chip">2 Years Warranty</span>
+                <span class="product-badge">${p.category}${p.availability && p.availability !== "In stock" ? " | " + p.availability : ""}</span>${p.warranty ? `<span class="warranty-chip">${p.warranty}</span>` : ""}
                 <img src="${p.thumb || p.image}" alt="${p.imageAlt || p.name}" width="${p.imageWidth || 800}" height="${p.imageHeight || 600}" loading="lazy" decoding="async" />
               </div>
               <div class="product-info">

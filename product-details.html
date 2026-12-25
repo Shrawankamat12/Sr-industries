@@ -296,13 +296,13 @@
     (function () {
       const products = window.PRODUCTS || [];
       const id = new URLSearchParams(window.location.search).get("id");
-      const p = products.find((x) => x.id === id) || products[0];
+      const p = products.find((x) => x.id === id) ;
       const wrap = document.getElementById("pd-body");
       const title = document.getElementById("pd-title");
       const crumb = document.getElementById("pd-crumb");
 
       if (!p) {
-        wrap.innerHTML = '<div class="panel-box" style="text-align:center"><p>Product not found. <a href="products.html" style="color:var(--electric);font-weight:600">Return to Catalogue</a></p></div>';
+        wrap.innerHTML = '<div class="panel-box" style="text-align:center"><p>Product not available. <a href="products.html" style="color:var(--electric);font-weight:600">Return to Catalogue</a></p></div>';
         return;
       }
 
@@ -457,7 +457,7 @@
           (r) => `
         <article class="product-card tilt-card">
           <div class="product-image">
-            <span class="product-badge">${r.category}</span><span class="warranty-chip">2 Years Warranty</span>
+            <span class="product-badge">${r.category}${r.availability && r.availability !== "In stock" ? " | " + r.availability : ""}</span>${r.warranty ? `<span class="warranty-chip">${r.warranty}</span>` : ""}
             <img src="${r.thumb || r.image}" alt="${r.imageAlt || r.name}" width="${r.imageWidth || 800}" height="${r.imageHeight || 600}" loading="lazy" decoding="async" />
           </div>
           <div class="product-info">

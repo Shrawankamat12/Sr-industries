@@ -51,13 +51,15 @@ const [db, cats, chargers] = [
   await published("categories"),
   await published("chargers"),
 ];
+const live = (await fetch(`https://firestore.googleapis.com/v1/projects/${FB.projectId}/databases/(default)/documents/settings/public?key=${FB.apiKey}`)).ok;
+cats.sort((a, b) => (a.order || 999) - (b.order || 999));
 const slugify = (s) =>
   s
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 const items = (
-  db.length ? db.sort((a, b) => (a.order ?? 999) - (b.order ?? 999)) : PRODUCTS
+  live || db.length ? db.filter((p) => !p.category || cats.some((c) => c.name === p.category)).sort((a, b) => (a.order || 999) - (b.order || 999)) : PRODUCTS
 ).map((p) => ({
   features: [],
   applications: [],
@@ -85,7 +87,11 @@ for (const f of fs.readdirSync("."))
 fs.copyFileSync("js/products.js", "dist/js/products-seed.js");
 // Turn images uploaded in the admin into real files.
 fs.mkdirSync("dist/assets/uploads", { recursive: true });
+<<<<<<< HEAD
 for (const path of new Set(items.flatMap((p) => [p.image, ...(p.gallery || [])]))) {
+=======
+for (const path of new Set([...items, ...cats].flatMap((p) => [p.image, ...(p.gallery || [])]))) {
+>>>>>>> ae4ca7b (upadtedd)
   const m = String(path).match(/^assets\/uploads\/([\w-]+)\.(webp|jpg)$/);
   if (!m) continue;
   const r = await fetch(
@@ -96,11 +102,20 @@ for (const path of new Set(items.flatMap((p) => [p.image, ...(p.gallery || [])])
   const data = obj((await r.json()).fields).data;
   fs.writeFileSync("dist/" + path, Buffer.from(data.split(",")[1], "base64"));
 }
+<<<<<<< HEAD
 const categories = cats.length ? cats.map((c) => c.name) : PRODUCT_CATEGORIES;
+=======
+const categories = live || cats.length ? cats.map((c) => c.name) : PRODUCT_CATEGORIES;
+>>>>>>> ae4ca7b (upadtedd)
 fs.appendFileSync(
   "dist/js/products.js",
   `\nwindow.PRODUCTS=${JSON.stringify(items)};\nwindow.PRODUCT_CATEGORIES=${JSON.stringify(categories)};\nwindow.priceNote=p=>p&&p.price?(p.priceWithCharger?"with Charger ":"")+"+ GST "+(p.gst??18)+"%":"";\n`,
 );
+for (const f of fs.readdirSync("dist"))
+  if (f.endsWith(".html")) {
+    const file = "dist/" + f;
+    fs.writeFileSync(file, read(file).replace('<script src="js/products.js"></script>', '$&<script src="admin/config.js"></script><script src="js/live.js"></script>'));
+  }
 const esc = (v) =>
   String(v ?? "").replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
 const sub = (s, a, b) => {
@@ -108,7 +123,7 @@ const sub = (s, a, b) => {
     throw new Error("Template changed: " + a);
   return s.replace(a, () => b);
 };
-const tpl = read("product-details.html");
+const tpl = read("dist/product-details.html");
 for (const p of items) {
   const url = `${SITE}products/${p.slug}/`,
     title = p.seoTitle || `${p.name} | SR INDUSTRIES`,
