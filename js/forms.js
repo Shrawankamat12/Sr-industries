@@ -350,7 +350,7 @@
         const waUrl = window.getWhatsAppUrl(waText);
         let opened = null;
         try {
-          opened = window.open(waUrl, "_blank", "noopener");
+          opened = window.open(waUrl, "_blank"); if (opened) opened.opener = null;
         } catch (_) {
           opened = null;
         }
