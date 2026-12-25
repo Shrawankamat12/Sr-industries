@@ -83,6 +83,19 @@ for (const f of fs.readdirSync("."))
   )
     fs.cpSync(f, "dist/" + f, { recursive: true });
 fs.copyFileSync("js/products.js", "dist/js/products-seed.js");
+// Turn images uploaded in the admin into real files.
+fs.mkdirSync("dist/assets/uploads", { recursive: true });
+for (const path of new Set(items.flatMap((p) => [p.image, ...(p.gallery || [])]))) {
+  const m = String(path).match(/^assets\/uploads\/([\w-]+)\.(webp|jpg)$/);
+  if (!m) continue;
+  const r = await fetch(
+    `https://firestore.googleapis.com/v1/projects/${FB.projectId}/databases/(default)/documents/images/${m[1]}?key=${FB.apiKey}`,
+  );
+  if (!r.ok)
+    throw new Error("Image read failed, keeping the old website: " + path);
+  const data = obj((await r.json()).fields).data;
+  fs.writeFileSync("dist/" + path, Buffer.from(data.split(",")[1], "base64"));
+}
 const categories = cats.length ? cats.map((c) => c.name) : PRODUCT_CATEGORIES;
 fs.appendFileSync(
   "dist/js/products.js",
